@@ -3,8 +3,9 @@ title: Welcome to Quartz
 ---
 ## AI
 
+- [[AI Notes]] 
 - [[unsloth]]
-- 
+
 ## UI
 
 - [[Laravel]] 
@@ -19,4 +20,7 @@ title: Welcome to Quartz
 
 - [[Nmap]]
 - [[OpenVAS]]
+## Books
+
+ - [[Book Notes]] 
 
